@@ -1,0 +1,8 @@
+[
+  {"question": "REPLACE with a question whose answer is in your PDFs",
+   "expected_keywords": ["keyword that must appear in a correct answer"],
+   "expected_source": "your_file.pdf"},
+  {"question": "Write 15-20 of these BY HAND from your PDFs",
+   "expected_keywords": ["another keyword"],
+   "expected_source": "your_file.pdf"}
+]
